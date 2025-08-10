@@ -1,0 +1,4 @@
+Crime_Type,Location,Day,Hour,Month,Latitude,Longitude
+Theft,Downtown,Friday,21,October,17.385044,78.486671
+Assault,Uptown,Monday,14,January,17.450001,78.380000
+Burglary,Suburbs,Saturday,3,March,17.400000,78.500000
